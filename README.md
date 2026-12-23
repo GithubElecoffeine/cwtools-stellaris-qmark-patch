@@ -1,4 +1,4 @@
-[English](README.md) | [中文](README_zh.md)
+[English](README.md) | [Chinese](README_zh.md)
 # cwtools Stellaris 4.6.2 `key? =` fix patch
 
 A small patch for [cwtools/cwtools](https://github.com/cwtools/cwtools) that lets it recognize `key? = { ... }`, so vanilla content no longer fails to parse.
