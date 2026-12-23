@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36779472/README.md)
 [English](README.md) | [中文](README_zh.md)
 # cwtools Stellaris 4.6.2 `key? =` fix patch
 
