@@ -1,3 +1,4 @@
+[English](README.md) | [中文](README_zh.md)
 [README.md](https://github.com/user-attachments/files/36778764/README.md)
 # cwtools Stellaris 4.6.2 `key? =` parser patch
 
